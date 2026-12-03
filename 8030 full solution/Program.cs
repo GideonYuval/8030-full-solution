@@ -60,15 +60,31 @@ namespace _8030_full_solution
             DoAnimalStuff(d1);
             DoAnimalStuff(c1);
 
+            Animal an1 = new Animal();
+            //an1.Growl(); //compile error, no Animal.Growl()
+            //((Dog)an1).Growl(); //RT error, can't cast Animal to Dog
+            
+            Animal an2 = new Dog();
+            //an2.Growl(); //Compile error
+            ((Dog)an2).Growl(); //OK
+
+            //Dog d2 = new Animal(); //Compile error
+
+
+
+
+
             //DoAnimalStuff(car); //can't convert
             //d1 = (Dog)c1; //can't convert
-            
+
+
+
             Animal a2 = new Dog();
-            //Dog d2 = new Animal();
-            Cat c2 = new Cat();
             a2.MakeNoise();
             //a2.Growl();
             //((Dog)a2).Growl();
+
+            Cat c2 = new Cat();
             //((Dog)c2).Growl();
 
             Animal a3 = new Cat();
